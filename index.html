@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Split Screen</title>
+  <style>
+    body, html { margin: 0; height: 100%; overflow: hidden; }
+    .split { display: flex; height: 100%; }
+    .left, .right { flex: 1; display: flex; justify-content: center; align-items: center; color: white; font-size: 2em; transition: 0.5s; }
+    .left { background: #3498db; }
+    .right { background: #e74c3c; }
+    .left:hover, .right:hover { flex: 3; }
+  </style>
+</head>
+<body>
+  <div class="split">
+    <div class="left">Left Side</div>
+    <div class="right">Right Side</div>
+  </div>
+</body>
+</html>
